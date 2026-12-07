@@ -358,7 +358,7 @@ export function ConsortiumPage({ c }: { c: Content }) {
               </div>
             </div>
           ) : null}
-          <div className="cs-film cs-reveal">
+          <div className="cs-film cs-film-small cs-reveal">
             <FilmPlayer
               src={img('film.mp4')}
               poster={img('film-poster.webp')}

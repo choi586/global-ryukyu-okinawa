@@ -1803,3 +1803,11 @@ a.cs-conference-photo:hover img { transform: scale(1.03); }
 /* Short film above the 30-second film in the archive section. */
 .cs-film-feature { margin-bottom: 24px; }
 .cs-film-feature .cs-media-frame { border-radius: 0; height: 100%; }
+
+/* The 30-second film sits below the short film as a compact card. */
+.cs-film.cs-film-small { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); max-width: 560px; }
+.cs-film-small .cs-film-copy { align-self: center; padding: 18px 22px; }
+.cs-film-small .cs-film-copy h3 { font-size: 1.05rem; line-height: 1.45; }
+.cs-film-small .cs-film-copy .cs-card-type { margin-bottom: 6px; font-size: 0.72rem; }
+.cs-film-small .cs-film-play span { width: 44px; height: 44px; }
+.cs-film-small .cs-film-play span::after { margin: 14px 0 0 17px; border-width: 8px 0 8px 13px; }
