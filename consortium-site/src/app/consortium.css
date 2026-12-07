@@ -1799,3 +1799,7 @@ a.cs-conference-photo:hover img { transform: scale(1.03); }
 
 /* Short lines inside an opened program item sit closer together. */
 .cs-program-detail { gap: 6px; }
+
+/* Short film above the 30-second film in the archive section. */
+.cs-film-feature { margin-bottom: 24px; }
+.cs-film-feature .cs-media-frame { border-radius: 0; height: 100%; }

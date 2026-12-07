@@ -76,6 +76,8 @@ export type Content = {
     filmPlay: string;
     filmType: string;
     filmTitle: string;
+    /** Short film shown above the 30-second film (a YouTube address). */
+    shortFilm?: { type: string; title: string; text: string; youtube: string };
     outputs: { type: string; status: string; title: string; text: string }[];
     newsTitle: string;
     news: { date: string; kind: string; title: string; href: string }[];

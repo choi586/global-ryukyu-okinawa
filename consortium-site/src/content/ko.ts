@@ -234,6 +234,12 @@ export const ko: Content = {
     filmAria: '사업단 영상 「고립을 읽다」 30초',
     filmType: '영상 · 30초',
     filmTitle: '마음을 잇다, 세상을 잇다',
+    shortFilm: {
+      type: '단편영화 · 9분 37초',
+      title: '〈동기화율 36%〉',
+      text: '2041년, 사람들의 하루를 또래 평균과 비교해 ‘동기화율’로 보여 주는 세상. 숫자로 측정되는 세상에서 우리를 버티게 하는 것은 무엇일까.',
+      youtube: 'https://youtu.be/1UyzjoWCv6A',
+    },
     outputs: [
       {
         type: '연구총서 1',

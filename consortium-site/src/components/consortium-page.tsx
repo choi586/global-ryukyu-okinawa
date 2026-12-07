@@ -3,6 +3,7 @@ import { SiteFooter } from '@/components/site-footer';
 import { asset } from '@/lib/base-path';
 import type { Content } from '@/content/types';
 import { FilmPlayer } from '@/components/film-player';
+import { YoutubePlayer } from '@/components/youtube-player';
 
 const img = (name: string) => asset(`/images/consortium/${name}`);
 
@@ -347,6 +348,16 @@ export function ConsortiumPage({ c }: { c: Content }) {
             label={archive.label}
             title={<span id="cs-archive-title">{archive.title}</span>}
           />
+          {archive.shortFilm ? (
+            <div className="cs-film cs-film-feature cs-reveal">
+              <YoutubePlayer url={archive.shortFilm.youtube} title={archive.shortFilm.title} />
+              <div className="cs-film-copy">
+                <p className="cs-card-type">{archive.shortFilm.type}</p>
+                <h3>{archive.shortFilm.title}</h3>
+                <p>{archive.shortFilm.text}</p>
+              </div>
+            </div>
+          ) : null}
           <div className="cs-film cs-reveal">
             <FilmPlayer
               src={img('film.mp4')}
