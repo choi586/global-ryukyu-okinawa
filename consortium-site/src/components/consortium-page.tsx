@@ -349,27 +349,35 @@ export function ConsortiumPage({ c }: { c: Content }) {
             title={<span id="cs-archive-title">{archive.title}</span>}
           />
           {archive.shortFilm ? (
-            <div className="cs-film cs-film-feature cs-reveal">
-              <YoutubePlayer url={archive.shortFilm.youtube} title={archive.shortFilm.title} />
+            <>
+              <div className="cs-film cs-reveal">
+                <YoutubePlayer url={archive.shortFilm.youtube} title={archive.shortFilm.title} />
+                <div className="cs-film-copy">
+                  <p className="cs-card-type">{archive.shortFilm.type}</p>
+                  <h3>{archive.shortFilm.title}</h3>
+                  <p>{archive.shortFilm.text}</p>
+                </div>
+              </div>
+              <p className="cs-film-more cs-reveal">
+                <a href={asset('/videos/')}>
+                  {archive.shortFilm.more} <span aria-hidden="true">→</span>
+                </a>
+              </p>
+            </>
+          ) : (
+            <div className="cs-film cs-reveal">
+              <FilmPlayer
+                src={img('film.mp4')}
+                poster={img('film-poster.webp')}
+                label={archive.filmAria}
+                playLabel={archive.filmPlay}
+              />
               <div className="cs-film-copy">
-                <p className="cs-card-type">{archive.shortFilm.type}</p>
-                <h3>{archive.shortFilm.title}</h3>
-                <p>{archive.shortFilm.text}</p>
+                <p className="cs-card-type">{archive.filmType}</p>
+                <h3>{archive.filmTitle}</h3>
               </div>
             </div>
-          ) : null}
-          <div className="cs-film cs-reveal">
-            <FilmPlayer
-              src={img('film.mp4')}
-              poster={img('film-poster.webp')}
-              label={archive.filmAria}
-              playLabel={archive.filmPlay}
-            />
-            <div className="cs-film-copy">
-              <p className="cs-card-type">{archive.filmType}</p>
-              <h3>{archive.filmTitle}</h3>
-            </div>
-          </div>
+          )}
           <ul className="cs-outputs">
             {archive.outputs.map((item) => (
               <li key={item.title} className="cs-output cs-reveal">

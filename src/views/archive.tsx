@@ -37,7 +37,7 @@ export default function Archive({ locale = 'ko' }: { locale?: Locale } = {}) {
             {ja ? '一般共同研究' : '일반공동연구'}
           </span>
           {/* The consortium's videos live on its own site, so they are kept in one place only. */}
-          <a className="archive-tab" href="/consortium/records/">
+          <a className="archive-tab" href="/consortium/videos/#records">
             {ja ? '孤立コンソーシアム ↗' : '고립컨소시엄 ↗'}
           </a>
         </nav>

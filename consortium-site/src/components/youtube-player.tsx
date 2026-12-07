@@ -9,11 +9,14 @@ export function YoutubePlayer({
   title,
   vertical = false,
   thumb,
+  thumbFocus,
 }: {
   url: string;
   title: string;
   vertical?: boolean;
   thumb?: string;
+  /** Where to keep the picture when a tall thumbnail is cropped to the frame. */
+  thumbFocus?: string;
 }) {
   const [playing, setPlaying] = useState(false);
   const id = youtubeId(url);
@@ -65,6 +68,7 @@ export function YoutubePlayer({
         src={`https://i.ytimg.com/vi/${id}/${sources[0]}.jpg`}
         alt=""
         loading="lazy"
+        style={thumbFocus ? { objectPosition: thumbFocus } : undefined}
         onError={(event) => nextSource(event.currentTarget)}
         // A missing size comes back as a 120px grey placeholder, not as an error.
         onLoad={(event) => {

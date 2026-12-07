@@ -31,8 +31,7 @@ export const ko: Content = {
     ['아카이브·성과', '#archive'],
     ['연구진', '/people/'],
     ['학술대회', '/conference/'],
-    ['오디오북', '/audiobook/'],
-    ['활동 기록', '/records/'],
+    ['영상 아카이브', '/videos/'],
   ],
   hero: { keysAria: '섬, 틈, 곁', keys: ['섬', '틈', '곁'], lines: ['고립을 읽다,', '곁을 잇다'] },
   about: {
@@ -239,6 +238,7 @@ export const ko: Content = {
       title: '〈동기화율 36%〉',
       text: '2041년, 사람들의 하루를 또래 평균과 비교해 ‘동기화율’로 보여 주는 세상. 숫자로 측정되는 세상에서 우리를 버티게 하는 것은 무엇일까.',
       youtube: 'https://youtu.be/1UyzjoWCv6A',
+      more: '영상 더 보기',
     },
     outputs: [
       {

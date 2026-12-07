@@ -72,7 +72,7 @@ export default {
               .map((path) => `<url><loc>${origin}${path}</loc></url>`)
               .join('') +
             // The consortium site is a separate static project under /consortium/.
-            ['', 'people/', 'conference/', 'audiobook/', 'records/']
+            ['', 'people/', 'conference/', 'videos/']
               .map((page) => `<url><loc>${origin}/consortium/${page}</loc></url>`)
               .join('') +
             '</urlset>',
