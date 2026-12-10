@@ -86,7 +86,12 @@ export function NoticeEditor({ notice }: { notice?: Notice }) {
               </p>
             </label>
             <p className="field-help">
-              본문은 일반 텍스트로 저장됩니다. 이미지는 본문 아래에 표시됩니다.
+              {notice?.bodyFormat === 'structured'
+                ? '표·굵은 글씨·소제목 서식은 저장 후에도 유지됩니다.'
+                : '본문은 일반 텍스트로 저장됩니다.'}{' '}
+              {notice?.imagesPosition === 'before-body'
+                ? '이미지는 본문 위에 표시됩니다.'
+                : '이미지는 본문 아래에 표시됩니다.'}
             </p>
           </section>
           <section className="editor-panel stack-form">

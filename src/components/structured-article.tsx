@@ -7,7 +7,7 @@ export function StructuredArticle({ text }: { text: string }) {
     part.startsWith('**') && part.endsWith('**')
       ? <strong key={i}><ArticleText text={part.slice(2, -2)} /></strong>
       : <ArticleText key={i} text={part} />);
-  return <>{text.split(/\n\s*\n/).map((block, i) => {
+  return <>{text.replace(/\r\n?/g, '\n').split(/\n\s*\n/).map((block, i) => {
     const lines = block.split('\n');
     if (block.startsWith('## ')) return <h2 key={i}>{inline(block.slice(3))}</h2>;
     if (lines.every(line => line.startsWith('|') && line.endsWith('|'))) {

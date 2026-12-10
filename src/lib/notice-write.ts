@@ -69,6 +69,8 @@ export async function writeNotice(request: Request, previous?: Notice) {
     slug: previous?.slug || id,
     title,
     body,
+    ...(previous?.bodyFormat ? { bodyFormat: previous.bodyFormat } : {}),
+    ...(previous?.imagesPosition ? { imagesPosition: previous.imagesPosition } : {}),
     status,
     pinned: form.get('pinned') === 'true',
     publishedAt: previous?.publishedAt || now,
